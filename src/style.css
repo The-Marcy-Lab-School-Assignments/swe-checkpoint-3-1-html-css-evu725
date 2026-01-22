@@ -17,3 +17,101 @@ img {
 }
 
 /* Add your styles below */
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+}
+
+/* Header */
+header {
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+header img {
+  width: 100px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+nav>a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav>a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  background-color: #f5f5f5;
+}
+
+/* User Information */
+.userBio-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding-top: 40px;
+}
+
+.content {
+  max-width: 500px;
+}
+
+
+#ada-img {
+  max-width: 300px;
+  border-radius: 50%;
+}
+
+main {
+  color:white;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.bold-num {
+  font-weight: bold;
+}
+
+p {
+  line-height: 1.5
+}
+
+/* Image post */
+.cats {
+  display: grid;
+  gap: 20px;
+  padding: 40px;
+}
+
+.cats li figure {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .cats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .cats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
